@@ -1,4 +1,4 @@
-#Mon, Oct 5
+# Mon, Oct 5
 * buy more netlist
 * DLQs/json/[[Refocus]]
 * 9am: standup
